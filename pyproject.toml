@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "attention-from-scratch"
+version = "0.1.0"
+description = "Self-attention and multi-head transformers from scratch in NumPy, every matrix explained"
+requires-python = ">=3.9"
+license = { file = "LICENSE" }
+authors = [{ name = "Aman Elugam" }]
+dependencies = ["numpy"]
+
+[project.scripts]
+attention-demo = "attention:demo"
