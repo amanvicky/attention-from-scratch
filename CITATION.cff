@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use attention-from-scratch in your research or work, please cite it as below."
+title: "attention-from-scratch"
+authors:
+  - family-names: "Elugam"
+    given-names: "Aman"
+    alias: "amanvicky"
+repository-code: "https://github.com/amanvicky/attention-from-scratch"
+url: "https://github.com/amanvicky/attention-from-scratch"
+abstract: "Self-attention and multi-head transformers from scratch in NumPy, for learning."
+license: MIT
